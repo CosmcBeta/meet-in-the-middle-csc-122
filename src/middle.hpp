@@ -1,3 +1,18 @@
+#pragma once
+
 #include <string>
 
-std::string hello();
+class Middle
+{
+public:
+    Middle();
+    ~Middle();
+
+    int getMedian(const std::string& filePath);
+
+    void addNum(int num);
+
+private:
+    int* numbers_;
+    int size_;
+};
